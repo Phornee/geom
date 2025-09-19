@@ -30,7 +30,6 @@
     <ClCompile Include="src\line3.cpp" />
     <ClCompile Include="src\plane.cpp" />
     <ClCompile Include="src\sphere.cpp" />
-    <ClCompile Include="src\vector2.cpp" />
     <ClCompile Include="src\vector3.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
