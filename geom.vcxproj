@@ -23,12 +23,14 @@
     <ClInclude Include="src\line3.h" />
     <ClInclude Include="src\plane.h" />
     <ClInclude Include="src\sphere.h" />
+    <ClInclude Include="src\vector2.h" />
     <ClInclude Include="src\vector3.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\line3.cpp" />
     <ClCompile Include="src\plane.cpp" />
     <ClCompile Include="src\sphere.cpp" />
+    <ClCompile Include="src\vector2.cpp" />
     <ClCompile Include="src\vector3.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">

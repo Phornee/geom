@@ -47,7 +47,7 @@ Vector3 Vector3::normalized() const
         return Vector3(x / mod, y / mod, z / mod);
     }
     else {
-        return Vector3(0, 0, 0);
+        return zero;
     }
 }
 

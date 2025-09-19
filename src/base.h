@@ -5,11 +5,14 @@
 #include "vector3.h"
 #include "line3.h"
 
+#define EPSILON 0.0000001f
+
 class Intersection
 {
 public:
     float                   lambda = 0.0f; // The lambda value of the intersection
     std::optional<Vector3>  barycentric = std::nullopt;  // The barycentric coordinates of the intersection, if applicable
+    
     Intersection() = default;
     Intersection(float _lambda, std::optional<Vector3> _barycentric = std::nullopt)
         : lambda(_lambda), barycentric(_barycentric) {

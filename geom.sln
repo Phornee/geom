@@ -8,12 +8,9 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "vector_unittest", "..\vecto
 		{FBD019FB-473E-4881-8963-1F467399D730} = {FBD019FB-473E-4881-8963-1F467399D730}
 	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "blunder", "..\blunder\blunder.vcxproj", "{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}"
-	ProjectSection(ProjectDependencies) = postProject
-		{FBD019FB-473E-4881-8963-1F467399D730} = {FBD019FB-473E-4881-8963-1F467399D730}
-	EndProjectSection
-EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "geom", "geom.vcxproj", "{FBD019FB-473E-4881-8963-1F467399D730}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test", "test\test.vcxproj", "{544106D9-328E-42C6-AAA9-14E801D2A841}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -31,14 +28,6 @@ Global
 		{2AB11477-0CA3-4874-8226-1B4EE78EF814}.Release|x64.Build.0 = Release|x64
 		{2AB11477-0CA3-4874-8226-1B4EE78EF814}.Release|x86.ActiveCfg = Release|Win32
 		{2AB11477-0CA3-4874-8226-1B4EE78EF814}.Release|x86.Build.0 = Release|Win32
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Debug|x64.ActiveCfg = Debug|x64
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Debug|x64.Build.0 = Debug|x64
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Debug|x86.ActiveCfg = Debug|Win32
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Debug|x86.Build.0 = Debug|Win32
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Release|x64.ActiveCfg = Release|x64
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Release|x64.Build.0 = Release|x64
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Release|x86.ActiveCfg = Release|Win32
-		{DABD5AC3-AF2D-412A-88A3-6FDDAFE85D58}.Release|x86.Build.0 = Release|Win32
 		{FBD019FB-473E-4881-8963-1F467399D730}.Debug|x64.ActiveCfg = Debug|x64
 		{FBD019FB-473E-4881-8963-1F467399D730}.Debug|x64.Build.0 = Debug|x64
 		{FBD019FB-473E-4881-8963-1F467399D730}.Debug|x86.ActiveCfg = Debug|Win32
@@ -47,6 +36,14 @@ Global
 		{FBD019FB-473E-4881-8963-1F467399D730}.Release|x64.Build.0 = Release|x64
 		{FBD019FB-473E-4881-8963-1F467399D730}.Release|x86.ActiveCfg = Release|Win32
 		{FBD019FB-473E-4881-8963-1F467399D730}.Release|x86.Build.0 = Release|Win32
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Debug|x64.ActiveCfg = Debug|x64
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Debug|x64.Build.0 = Debug|x64
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Debug|x86.ActiveCfg = Debug|Win32
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Debug|x86.Build.0 = Debug|Win32
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Release|x64.ActiveCfg = Release|x64
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Release|x64.Build.0 = Release|x64
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Release|x86.ActiveCfg = Release|Win32
+		{544106D9-328E-42C6-AAA9-14E801D2A841}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

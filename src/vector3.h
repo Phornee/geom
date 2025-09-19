@@ -3,8 +3,6 @@
 #include <iostream> 
 
 class Vector3 {
-private:
-
 public:
     static Vector3 forward; 
     static Vector3 backward; 

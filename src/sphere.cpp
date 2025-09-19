@@ -22,8 +22,8 @@ std::list<float> Sphere::intersects(const Line3& line) {
     float sqrt_discriminant = sqrt(discriminant);
     float t1 = (-b - sqrt_discriminant) / (2.0f * line.qa);
     float t2 = (-b + sqrt_discriminant) / (2.0f * line.qa);
-    if (t1 >= 0) intersections.push_back(t1);
-    if (t2 >= 0 && t2 != t1) intersections.push_back(t2);
+    intersections.push_back(t1);
+    if (t2 != t1) intersections.push_back(t2);
     return intersections;
 }
 
